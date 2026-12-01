@@ -1,5 +1,7 @@
 ##
 remakijg eeehhaeeeeees
+<br><br>
+pages [新book](https://gaburgersnail.atabook.org/) [pronouns page](https://en.pronouns.page/@gaburgerSnail)
 
 
 
