@@ -25,7 +25,7 @@
 <ins>mentally unwell</ins>  ⸝⸝  <i>aiwec</i>
 </p>
 <p align="center">
-cs
+<a href="https://en.pronouns.page/@gaburgersnail">prns</a> <a href="https://gaburgersnail.atabook.org/">ata</a>
 </p>
 <p align="center">
 ۶ৎ
