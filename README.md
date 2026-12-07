@@ -1,26 +1,34 @@
 ## remaking <EEEWWW
+<br><br>
 <div align="center">
   <table>
     <tr>
       <td>
-<img align="left" width="250" alt="⋆ ˚｡⋆୨୧⋆｡˚ ⋆" src="https://github.com/user-attachments/assets/53bfa621-3b4f-4581-9e7f-88cf8ceca5bb" />
+<img width="300" height="" alt="puppy" src="https://github.com/user-attachments/assets/00234ace-6c21-42ac-8476-146c22b80943" />
       </td>
       <td>
        <br><br>
 <p align="center">
-txt
+<b>luke ou pup</b><img width="30" height="" alt="paws" src="https://github.com/user-attachments/assets/eae7db69-516f-4c14-8bff-7fb9aaeb8a01" />
+
 </p>
 <p align="center">
-txt
+<ins>he</ins> / <ins>they</ins>
 </p>
 <p align="center">       
-txt
+<i>minor</i>
 </p>
 <p align="center">
-txt
+<img width="25" height="" alt="treat" src="https://github.com/user-attachments/assets/6bf23eb4-2774-44be-afc7-6913924dc70e" />pupgendr ♡<i>ftm</i>
 </p>
 <p align="center">
-txt
+<ins>mentally unwell</ins>  ⸝⸝  <i>aiwec</i>
+</p>
+<p align="center">
+cs
+</p>
+<p align="center">
+۶ৎ
 </p>
        <br><br>
   </td>
@@ -31,7 +39,11 @@ txt
 
 
 <br><br>
-pages [新book](https://gaburgersnail.atabook.org/) [pronouns page](https://en.pronouns.page/@gaburgerSnail)
+
+
+<p align="center">
+<img width="250" height="" alt="dede" src="https://github.com/user-attachments/assets/49899349-3027-431b-9dde-7880cee2b3a6" />
+</p>
 
 
 
