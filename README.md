@@ -22,7 +22,7 @@
 <img width="25" height="" alt="treat" src="https://github.com/user-attachments/assets/6bf23eb4-2774-44be-afc7-6913924dc70e" />pupgendr ♡<i>ftm</i>
 </p>
 <p align="center">
-<ins>unwell</ins>  .  <i>aiwec</i>
+<ins>aiwec</ins>
 </p>
 <p align="center">
 <a href="https://en.pronouns.page/@gaburgersnail">prns</a> <a href="https://gaburgersnail.atabook.org/">ata</a>
